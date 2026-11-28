@@ -78,7 +78,7 @@ const TOGS = {
   br: ["Rahmen rechts", IC.sideR],
   bb: ["Rahmen unten", IC.sideB],
   bl: ["Rahmen links", IC.sideL],
-  bcSame: ["Rahmen in Textfarbe", IC.sameColor],
+  bcSame: ["Rahmenfarbe = Textfarbe", IC.sameColor],
   uppercase: ["Großbuchstaben", () => txt("AA", "font-weight:600;font-size:11px")],
   full: ["Volle Breite", IC.full],
   shOn: ["Schatten ein/aus", IC.shadow],
@@ -295,6 +295,8 @@ function refreshDerived() {
     list.forEach(({ btn, value }) => btn.setAttribute("aria-pressed", String(state[key] === value)));
   });
   togButtons.forEach((btn, key) => btn.setAttribute("aria-pressed", String(!!state[key])));
+  const bcField = $('.colorField[data-color="bc"]');
+  if (bcField) bcField.classList.toggle("off", !!state.bcSame);
 }
 
 function syncForm() {

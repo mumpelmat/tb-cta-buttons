@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "CTA-Buttons",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Fügt frei konfigurierbare Call-to-Action-Buttons (mit oder ohne Icon) in E-Mails ein – mit Vorlagen, Live-Vorschau und eigenen Presets.",
   "browser_specific_settings": {
     "gecko": {

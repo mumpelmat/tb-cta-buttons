@@ -169,3 +169,6 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
 button.primary:hover { filter: brightness(1.08); }
 .segBtn, .togBtn { border-radius: 0; }
 .segBtn:hover, .togBtn:hover { border-color: transparent; }
+
+.ctl .colorField { flex: 1; }
+.colorField.off .swatchBtn { opacity: .4; pointer-events: none; }
