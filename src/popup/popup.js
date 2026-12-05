@@ -1,5 +1,8 @@
 "use strict";
 
+const t = I18N.message;
+CTA.localize(t);
+
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 
@@ -64,24 +67,24 @@ const IC = {
 
 // Einfachauswahl: key → [wert, Tooltip, Inhalt]
 const SEGS = {
-  iconPos: [["left", "Icon links vom Text", IC.posLeft], ["right", "Icon rechts vom Text", IC.posRight]],
-  fill: [["solid", "Einfarbig", IC.solid], ["gradient", "Farbverlauf", IC.grad], ["none", "Transparent (Outline)", IC.outline]],
-  gradDir: [["to bottom", "Senkrecht", () => txt("↓")], ["to right", "Waagerecht", () => txt("→")], ["135deg", "Diagonal", () => txt("↘")]],
-  bs: [["solid", "Durchgezogen", IC.bsSolid], ["dashed", "Gestrichelt", IC.bsDashed], ["dotted", "Gepunktet", IC.bsDotted], ["double", "Doppelt (ab 3 px)", IC.bsDouble]],
-  weight: [["normal", "Normal", () => txt("Aa")], ["bold", "Fett", () => txt("Aa", "font-weight:700")]],
-  align: [["left", "Linksbündig", IC.alLeft], ["center", "Zentriert", IC.alCenter], ["right", "Rechtsbündig", IC.alRight]],
+  iconPos: [["left", t("iconLeft"), IC.posLeft], ["right", t("iconRight"), IC.posRight]],
+  fill: [["solid", t("fillSolid"), IC.solid], ["gradient", t("fillGradient"), IC.grad], ["none", t("fillNone"), IC.outline]],
+  gradDir: [["to bottom", t("gradientVertical"), () => txt("↓")], ["to right", t("gradientHorizontal"), () => txt("→")], ["135deg", t("gradientDiagonal"), () => txt("↘")]],
+  bs: [["solid", t("borderSolid"), IC.bsSolid], ["dashed", t("borderDashed"), IC.bsDashed], ["dotted", t("borderDotted"), IC.bsDotted], ["double", t("borderDouble"), IC.bsDouble]],
+  weight: [["normal", t("weightNormal"), () => txt("Aa")], ["bold", t("weightBold"), () => txt("Aa", "font-weight:700")]],
+  align: [["left", t("alignLeft"), IC.alLeft], ["center", t("alignCenter"), IC.alCenter], ["right", t("alignRight"), IC.alRight]],
 };
 
 // Ein/Aus-Schalter: key → [Tooltip, Inhalt]
 const TOGS = {
-  bt: ["Rahmen oben", IC.sideT],
-  br: ["Rahmen rechts", IC.sideR],
-  bb: ["Rahmen unten", IC.sideB],
-  bl: ["Rahmen links", IC.sideL],
-  bcSame: ["Rahmenfarbe = Textfarbe", IC.sameColor],
-  uppercase: ["Großbuchstaben", () => txt("AA", "font-weight:600;font-size:11px")],
-  full: ["Volle Breite", IC.full],
-  shOn: ["Schatten ein/aus", IC.shadow],
+  bt: [t("borderTop"), IC.sideT],
+  br: [t("borderRight"), IC.sideR],
+  bb: [t("borderBottom"), IC.sideB],
+  bl: [t("borderLeft"), IC.sideL],
+  bcSame: [t("borderSameColor"), IC.sameColor],
+  uppercase: [t("uppercase"), () => txt("AA", "font-weight:600;font-size:11px")],
+  full: [t("fullWidth"), IC.full],
+  shOn: [t("toggleShadow"), IC.shadow],
 };
 
 const segButtons = new Map(); // key -> [{btn, value}]
@@ -207,7 +210,7 @@ function buildColorField(host) {
   hexIn.maxLength = 7;
   hexIn.spellcheck = false;
   hexIn.className = "hexIn";
-  hexIn.setAttribute("aria-label", "Hex-Farbwert");
+  hexIn.setAttribute("aria-label", t("hexColor"));
 
   const mkSlider = (label, max) => {
     const row = mk("label", "sl");
@@ -217,7 +220,7 @@ function buildColorField(host) {
     row.append(t, r);
     return { row, r };
   };
-  const H = mkSlider("Farbton", 360), S = mkSlider("Sättigung", 100), L = mkSlider("Helligkeit", 100);
+  const H = mkSlider(t("hue"), 360), S = mkSlider(t("saturation"), 100), L = mkSlider(t("lightness"), 100);
   H.r.classList.add("hue");
   const fromSliders = () => commit(hslToHex(+H.r.value, +S.r.value, +L.r.value), true);
   [H, S, L].forEach((x) => x.r.addEventListener("input", fromSliders));
@@ -323,7 +326,7 @@ function makeCard(preset, deletable) {
   card.className = "card";
   card.tabIndex = 0;
   card.setAttribute("role", "button");
-  card.setAttribute("aria-label", "Vorlage " + preset.name);
+  card.setAttribute("aria-label", t("templateLabel", preset.name));
 
   const thumb = document.createElement("div");
   thumb.className = "thumb";
@@ -347,7 +350,8 @@ function makeCard(preset, deletable) {
     const del = document.createElement("button");
     del.type = "button";
     del.className = "del";
-    del.title = "Vorlage löschen";
+    del.title = t("deleteTemplate");
+    del.setAttribute("aria-label", del.title);
     del.textContent = "×";
     del.addEventListener("click", async (e) => {
       e.stopPropagation();
@@ -381,12 +385,12 @@ function renderGallery() {
 
   const h = document.createElement("div");
   h.className = "cat";
-  h.textContent = "Eigene Vorlagen";
+  h.textContent = t("customTemplates");
   root.append(h);
   if (custom.length === 0) {
     const e = document.createElement("div");
     e.className = "empty";
-    e.textContent = "Noch keine. Unter „Anpassen“ lässt sich der aktuelle Button als Vorlage speichern.";
+    e.textContent = t("noTemplates");
     root.append(e);
   } else {
     const g = document.createElement("div");
@@ -444,14 +448,14 @@ async function doInsert() {
   if (!state.text.trim()) {
     showTab("editor");
     $('[data-k="text"]').focus();
-    return setStatus("Bitte eine Beschriftung eingeben.", true);
+    return setStatus(t("errorText"), true);
   }
   if (!CTA.safeUrl(state.url)) {
     showTab("editor");
     $("#url").focus();
-    return setStatus("Bitte einen gültigen Link eingeben (http, https, mailto oder tel).", true);
+    return setStatus(t("errorUrl"), true);
   }
-  if (!composeTab) return setStatus("Kein Nachrichtenfenster gefunden.", true);
+  if (!composeTab) return setStatus(t("errorCompose"), true);
 
   const html = CTA.buildHtml(state);
   const text = CTA.buildPlainText(state);
@@ -471,7 +475,7 @@ async function doInsert() {
       await fallbackAppend(html, text);
       ok = true;
     } catch (e) {
-      return setStatus("Einfügen fehlgeschlagen: " + (e && e.message ? e.message : e), true);
+      return setStatus(t("errorInsert", String(e && e.message ? e.message : e)), true);
     }
   }
   await messenger.storage.local.set({ last: { ...state, url: "" } });
@@ -480,6 +484,7 @@ async function doInsert() {
 
 // ------------------------------------------------------------------ Start
 async function init() {
+  I18N.localizeDocument();
   $$(".colorField").forEach(buildColorField);
   $$("[data-seg]").forEach(buildSeg);
   $$("[data-tog]").forEach((h) => buildTog(h, h.dataset.tog));
@@ -496,8 +501,6 @@ async function init() {
       togButtons.set(k, b);
     });
   });
-  // Tooltips der übrigen Schalter
-  $$("[data-tip]").forEach((h) => { h.title = h.dataset.tip; });
 
   // Schriftarten
   const fontSel = $("#font");
@@ -513,7 +516,8 @@ async function init() {
   const none = document.createElement("button");
   none.type = "button";
   none.textContent = "∅";
-  none.title = "Kein Icon";
+  none.title = t("noIcon");
+  none.setAttribute("aria-label", none.title);
   none.addEventListener("click", () => { state.icon = ""; update(false); });
   quick.append(none);
   CTA.ICONS.forEach((ic) => {
@@ -545,12 +549,12 @@ async function init() {
   });
   $("#saveTpl").addEventListener("click", async () => {
     const name = $("#tplName").value.trim();
-    if (!name) return setStatus("Bitte einen Namen für die Vorlage eingeben.", true);
+    if (!name) return setStatus(t("errorTemplateName"), true);
     custom.push({ cat: "Eigene", id: "u" + Date.now(), name, cfg: { ...CTA.normalize(state), url: "" } });
     await messenger.storage.local.set({ custom });
     $("#tplName").value = "";
     renderGallery();
-    setStatus("Vorlage „" + name + "“ gespeichert.");
+    setStatus(t("templateSaved", name));
   });
   // Enter im Linkfeld fügt direkt ein.
   $("#url").addEventListener("keydown", (e) => { if (e.key === "Enter") doInsert(); });

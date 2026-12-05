@@ -1,0 +1,443 @@
+{
+  "extensionName": {
+    "message": "CTA-Buttons"
+  },
+  "extensionDescription": {
+    "message": "Fügt frei konfigurierbare Call-to-Action-Buttons (mit oder ohne Icon) in E-Mails ein – mit Vorlagen, Live-Vorschau und eigenen Presets."
+  },
+  "insertAction": {
+    "message": "CTA-Button einfügen"
+  },
+  "locale": {
+    "message": "de"
+  },
+  "tabPresets": {
+    "message": "Vorlagen"
+  },
+  "tabEditor": {
+    "message": "Anpassen"
+  },
+  "content": {
+    "message": "Inhalt"
+  },
+  "text": {
+    "message": "Text"
+  },
+  "link": {
+    "message": "Link"
+  },
+  "icon": {
+    "message": "Icon"
+  },
+  "color": {
+    "message": "Farbe"
+  },
+  "fill": {
+    "message": "Füllung"
+  },
+  "textColor": {
+    "message": "Textfarbe"
+  },
+  "background": {
+    "message": "Hintergrund"
+  },
+  "gradientEnd": {
+    "message": "Verlauf bis"
+  },
+  "direction": {
+    "message": "Richtung"
+  },
+  "borderShape": {
+    "message": "Rahmen & Form"
+  },
+  "width": {
+    "message": "Breite"
+  },
+  "corners": {
+    "message": "Ecken"
+  },
+  "style": {
+    "message": "Stil"
+  },
+  "sides": {
+    "message": "Seiten"
+  },
+  "shadow": {
+    "message": "Schatten"
+  },
+  "horizontal": {
+    "message": "Horizontal"
+  },
+  "vertical": {
+    "message": "Vertikal"
+  },
+  "blur": {
+    "message": "Weichheit"
+  },
+  "spread": {
+    "message": "Ausbreitung"
+  },
+  "opacity": {
+    "message": "Deckkraft"
+  },
+  "fontSize": {
+    "message": "Schrift & Größe"
+  },
+  "font": {
+    "message": "Schriftart"
+  },
+  "size": {
+    "message": "Größe"
+  },
+  "weight": {
+    "message": "Stärke"
+  },
+  "spacing": {
+    "message": "Zeichenabst."
+  },
+  "height": {
+    "message": "Höhe"
+  },
+  "position": {
+    "message": "Position"
+  },
+  "saveAsTemplate": {
+    "message": "Als Vorlage speichern"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "reset": {
+    "message": "Zurücksetzen"
+  },
+  "insert": {
+    "message": "In Nachricht einfügen"
+  },
+  "plainHint": {
+    "message": "Nur-Text-Nachricht: Es wird nur „Text: Link“ eingefügt. Für echte Buttons das HTML-Format verwenden."
+  },
+  "textPlaceholder": {
+    "message": "z. B. Jetzt entdecken"
+  },
+  "templateNamePlaceholder": {
+    "message": "Name der Vorlage"
+  },
+  "iconLeft": {
+    "message": "Icon links vom Text"
+  },
+  "iconRight": {
+    "message": "Icon rechts vom Text"
+  },
+  "fillSolid": {
+    "message": "Einfarbig"
+  },
+  "fillGradient": {
+    "message": "Farbverlauf"
+  },
+  "fillNone": {
+    "message": "Transparent (Outline)"
+  },
+  "gradientVertical": {
+    "message": "Senkrecht"
+  },
+  "gradientHorizontal": {
+    "message": "Waagerecht"
+  },
+  "gradientDiagonal": {
+    "message": "Diagonal"
+  },
+  "borderSolid": {
+    "message": "Durchgezogen"
+  },
+  "borderDashed": {
+    "message": "Gestrichelt"
+  },
+  "borderDotted": {
+    "message": "Gepunktet"
+  },
+  "borderDouble": {
+    "message": "Doppelt (ab 3 px)"
+  },
+  "weightNormal": {
+    "message": "Normal"
+  },
+  "weightBold": {
+    "message": "Fett"
+  },
+  "alignLeft": {
+    "message": "Linksbündig"
+  },
+  "alignCenter": {
+    "message": "Zentriert"
+  },
+  "alignRight": {
+    "message": "Rechtsbündig"
+  },
+  "borderTop": {
+    "message": "Rahmen oben"
+  },
+  "borderRight": {
+    "message": "Rahmen rechts"
+  },
+  "borderBottom": {
+    "message": "Rahmen unten"
+  },
+  "borderLeft": {
+    "message": "Rahmen links"
+  },
+  "borderSameColor": {
+    "message": "Rahmenfarbe = Textfarbe"
+  },
+  "uppercase": {
+    "message": "Großbuchstaben"
+  },
+  "fullWidth": {
+    "message": "Volle Breite"
+  },
+  "toggleShadow": {
+    "message": "Schatten ein/aus"
+  },
+  "hexColor": {
+    "message": "Hex-Farbwert"
+  },
+  "hue": {
+    "message": "Farbton"
+  },
+  "saturation": {
+    "message": "Sättigung"
+  },
+  "lightness": {
+    "message": "Helligkeit"
+  },
+  "deleteTemplate": {
+    "message": "Vorlage löschen"
+  },
+  "customTemplates": {
+    "message": "Eigene Vorlagen"
+  },
+  "noTemplates": {
+    "message": "Noch keine. Unter „Anpassen“ lässt sich der aktuelle Button als Vorlage speichern."
+  },
+  "errorText": {
+    "message": "Bitte eine Beschriftung eingeben."
+  },
+  "errorUrl": {
+    "message": "Bitte einen gültigen Link eingeben (http, https, mailto oder tel)."
+  },
+  "errorCompose": {
+    "message": "Kein Nachrichtenfenster gefunden."
+  },
+  "noIcon": {
+    "message": "Kein Icon"
+  },
+  "errorTemplateName": {
+    "message": "Bitte einen Namen für die Vorlage eingeben."
+  },
+  "templateLabel": {
+    "message": "Vorlage $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Blue"
+      }
+    }
+  },
+  "templateSaved": {
+    "message": "Vorlage „$NAME$“ gespeichert.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Blue"
+      }
+    }
+  },
+  "errorInsert": {
+    "message": "Einfügen fehlgeschlagen: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection closed"
+      }
+    }
+  },
+  "defaultText": {
+    "message": "Jetzt entdecken"
+  },
+  "category_solid": {
+    "message": "Einfarbig"
+  },
+  "category_gradient": {
+    "message": "Verlauf"
+  },
+  "category_outline": {
+    "message": "Outline"
+  },
+  "category_icon": {
+    "message": "Mit Icon"
+  },
+  "category_full": {
+    "message": "Vollbreite"
+  },
+  "preset_blau_name": {
+    "message": "Blau"
+  },
+  "preset_blau_text": {
+    "message": "Jetzt entdecken"
+  },
+  "preset_gruen_name": {
+    "message": "Grün"
+  },
+  "preset_gruen_text": {
+    "message": "Kostenlos testen"
+  },
+  "preset_orange_name": {
+    "message": "Orange"
+  },
+  "preset_orange_text": {
+    "message": "Angebot sichern"
+  },
+  "preset_rot_name": {
+    "message": "Rot"
+  },
+  "preset_rot_text": {
+    "message": "Jetzt handeln"
+  },
+  "preset_schwarz_name": {
+    "message": "Schwarz, eckig"
+  },
+  "preset_schwarz_text": {
+    "message": "Mehr erfahren"
+  },
+  "preset_pill_name": {
+    "message": "Pill Violett"
+  },
+  "preset_pill_text": {
+    "message": "Los geht's"
+  },
+  "preset_grau_name": {
+    "message": "Hellgrau"
+  },
+  "preset_grau_text": {
+    "message": "Zur Übersicht"
+  },
+  "preset_3d_name": {
+    "message": "Harter Schatten"
+  },
+  "preset_3d_text": {
+    "message": "Jetzt starten"
+  },
+  "preset_weich_name": {
+    "message": "Weicher Schatten"
+  },
+  "preset_weich_text": {
+    "message": "Jetzt starten"
+  },
+  "preset_sunset_name": {
+    "message": "Sunset"
+  },
+  "preset_sunset_text": {
+    "message": "Jetzt buchen"
+  },
+  "preset_ozean_name": {
+    "message": "Ozean"
+  },
+  "preset_ozean_text": {
+    "message": "Mehr dazu"
+  },
+  "preset_berry_name": {
+    "message": "Berry"
+  },
+  "preset_berry_text": {
+    "message": "Jetzt sichern"
+  },
+  "preset_minze_name": {
+    "message": "Minze"
+  },
+  "preset_minze_text": {
+    "message": "Ausprobieren"
+  },
+  "preset_o_blau_name": {
+    "message": "Outline Blau"
+  },
+  "preset_o_blau_text": {
+    "message": "Details ansehen"
+  },
+  "preset_o_dunkel_name": {
+    "message": "Outline Pill"
+  },
+  "preset_o_dunkel_text": {
+    "message": "Mehr erfahren"
+  },
+  "preset_o_gestrichelt_name": {
+    "message": "Gestrichelt"
+  },
+  "preset_o_gestrichelt_text": {
+    "message": "Jetzt anmelden"
+  },
+  "preset_o_doppelt_name": {
+    "message": "Doppelrahmen"
+  },
+  "preset_o_doppelt_text": {
+    "message": "Einladung ansehen"
+  },
+  "preset_i_kaufen_name": {
+    "message": "Kaufen"
+  },
+  "preset_i_kaufen_text": {
+    "message": "Jetzt kaufen"
+  },
+  "preset_i_termin_name": {
+    "message": "Termin"
+  },
+  "preset_i_termin_text": {
+    "message": "Termin vereinbaren"
+  },
+  "preset_i_mail_name": {
+    "message": "Nachricht"
+  },
+  "preset_i_mail_text": {
+    "message": "Nachricht senden"
+  },
+  "preset_i_download_name": {
+    "message": "Download"
+  },
+  "preset_i_download_text": {
+    "message": "Herunterladen"
+  },
+  "preset_i_anruf_name": {
+    "message": "Anrufen"
+  },
+  "preset_i_anruf_text": {
+    "message": "Jetzt anrufen"
+  },
+  "preset_i_weiter_name": {
+    "message": "Weiter ➜"
+  },
+  "preset_i_weiter_text": {
+    "message": "Mehr erfahren"
+  },
+  "preset_i_ok_name": {
+    "message": "Bestätigen"
+  },
+  "preset_i_ok_text": {
+    "message": "Bestätigen"
+  },
+  "preset_i_stern_name": {
+    "message": "Bewerten"
+  },
+  "preset_i_stern_text": {
+    "message": "Jetzt bewerten"
+  },
+  "preset_v_blau_name": {
+    "message": "Vollbreite Blau"
+  },
+  "preset_v_blau_text": {
+    "message": "Termin bestätigen"
+  },
+  "preset_v_verlauf_name": {
+    "message": "Vollbreite Verlauf"
+  },
+  "preset_v_verlauf_text": {
+    "message": "Jetzt anmelden"
+  }
+}

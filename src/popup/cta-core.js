@@ -30,7 +30,7 @@ var CTA = (() => {
   };
 
   const DEFAULTS = {
-    text: "Jetzt entdecken",
+    text: "Discover now",
     url: "",
     icon: "",
     iconPos: "left",
@@ -152,7 +152,7 @@ var CTA = (() => {
     const href = preview ? "#" : esc(safeUrl(c.url) || "#");
     const font = FONTS[c.font];
 
-    let label = c.uppercase ? c.text.toLocaleUpperCase("de") : c.text;
+    let label = c.uppercase ? c.text.toUpperCase() : c.text;
     label = esc(label);
     if (c.icon) {
       const icon = esc(c.icon);
@@ -206,50 +206,61 @@ var CTA = (() => {
   }
 
   // ---------------------------------------------------------------- Vorlagen
-  const P = (cat, id, name, cfg) => ({ cat, id, name, cfg });
+  const P = (categoryKey, id, name, cfg) => ({ categoryKey, cat: categoryKey, id, name, cfg });
 
   const PRESETS = [
     // Einfarbig
-    P("Einfarbig", "blau", "Blau", { text: "Jetzt entdecken", bg: "#2563eb", radius: 6 }),
-    P("Einfarbig", "gruen", "Grün", { text: "Kostenlos testen", bg: "#16a34a", radius: 8 }),
-    P("Einfarbig", "orange", "Orange", { text: "Angebot sichern", bg: "#f97316", radius: 4 }),
-    P("Einfarbig", "rot", "Rot", { text: "Jetzt handeln", bg: "#dc2626", radius: 6 }),
-    P("Einfarbig", "schwarz", "Schwarz, eckig", { text: "Mehr erfahren", bg: "#111827", radius: 0, uppercase: true, spacing: 1, padX: 32 }),
-    P("Einfarbig", "pill", "Pill Violett", { text: "Los geht's", bg: "#7c3aed", radius: 50, padX: 34 }),
-    P("Einfarbig", "grau", "Hellgrau", { text: "Zur Übersicht", bg: "#e5e7eb", color: "#111827", radius: 6 }),
-    P("Einfarbig", "3d", "Harter Schatten", { text: "Jetzt starten", bg: "#2563eb", radius: 8, shOn: true, shX: 0, shY: 4, shBlur: 0, shSpread: 0, shAlpha: 30 }),
-    P("Einfarbig", "weich", "Weicher Schatten", { text: "Jetzt starten", bg: "#16a34a", radius: 8, shOn: true, shX: 0, shY: 6, shBlur: 16, shSpread: 0, shAlpha: 30 }),
+    P("solid", "blau", "Blue", { text: "Discover now", bg: "#2563eb", radius: 6 }),
+    P("solid", "gruen", "Green", { text: "Try for free", bg: "#16a34a", radius: 8 }),
+    P("solid", "orange", "Orange", { text: "Get the offer", bg: "#f97316", radius: 4 }),
+    P("solid", "rot", "Red", { text: "Act now", bg: "#dc2626", radius: 6 }),
+    P("solid", "schwarz", "Black, square", { text: "Learn more", bg: "#111827", radius: 0, uppercase: true, spacing: 1, padX: 32 }),
+    P("solid", "pill", "Purple pill", { text: "Let's go", bg: "#7c3aed", radius: 50, padX: 34 }),
+    P("solid", "grau", "Light gray", { text: "View overview", bg: "#e5e7eb", color: "#111827", radius: 6 }),
+    P("solid", "3d", "Hard shadow", { text: "Get started", bg: "#2563eb", radius: 8, shOn: true, shX: 0, shY: 4, shBlur: 0, shSpread: 0, shAlpha: 30 }),
+    P("solid", "weich", "Soft shadow", { text: "Get started", bg: "#16a34a", radius: 8, shOn: true, shX: 0, shY: 6, shBlur: 16, shSpread: 0, shAlpha: 30 }),
 
     // Verlauf
-    P("Verlauf", "sunset", "Sunset", { text: "Jetzt buchen", fill: "gradient", bg: "#f12711", bg2: "#f5af19", gradDir: "to right", radius: 8, bc: "#f12711" }),
-    P("Verlauf", "ozean", "Ozean", { text: "Mehr dazu", fill: "gradient", bg: "#0ea5e9", bg2: "#2563eb", gradDir: "to bottom", radius: 6 }),
-    P("Verlauf", "berry", "Berry", { text: "Jetzt sichern", fill: "gradient", bg: "#7c3aed", bg2: "#db2777", gradDir: "135deg", radius: 50, padX: 34 }),
-    P("Verlauf", "minze", "Minze", { text: "Ausprobieren", fill: "gradient", bg: "#059669", bg2: "#34d399", gradDir: "to right", radius: 6 }),
+    P("gradient", "sunset", "Sunset", { text: "Book now", fill: "gradient", bg: "#f12711", bg2: "#f5af19", gradDir: "to right", radius: 8, bc: "#f12711" }),
+    P("gradient", "ozean", "Ocean", { text: "Learn more", fill: "gradient", bg: "#0ea5e9", bg2: "#2563eb", gradDir: "to bottom", radius: 6 }),
+    P("gradient", "berry", "Berry", { text: "Get it now", fill: "gradient", bg: "#7c3aed", bg2: "#db2777", gradDir: "135deg", radius: 50, padX: 34 }),
+    P("gradient", "minze", "Mint", { text: "Try it out", fill: "gradient", bg: "#059669", bg2: "#34d399", gradDir: "to right", radius: 6 }),
 
     // Outline
-    P("Outline", "o-blau", "Outline Blau", { text: "Details ansehen", fill: "none", color: "#2563eb", bw: 2, bc: "#2563eb", radius: 6 }),
-    P("Outline", "o-dunkel", "Outline Pill", { text: "Mehr erfahren", fill: "none", color: "#111827", bw: 2, bc: "#111827", radius: 50, padX: 32 }),
-    P("Outline", "o-gestrichelt", "Gestrichelt", { text: "Jetzt anmelden", fill: "none", color: "#16a34a", bw: 2, bc: "#16a34a", bs: "dashed", radius: 4 }),
-    P("Outline", "o-doppelt", "Doppelrahmen", { text: "Einladung ansehen", fill: "none", color: "#7c3aed", bw: 4, bc: "#7c3aed", bs: "double", radius: 4 }),
+    P("outline", "o-blau", "Blue outline", { text: "View details", fill: "none", color: "#2563eb", bw: 2, bc: "#2563eb", radius: 6 }),
+    P("outline", "o-dunkel", "Pill outline", { text: "Learn more", fill: "none", color: "#111827", bw: 2, bc: "#111827", radius: 50, padX: 32 }),
+    P("outline", "o-gestrichelt", "Dashed", { text: "Sign up now", fill: "none", color: "#16a34a", bw: 2, bc: "#16a34a", bs: "dashed", radius: 4 }),
+    P("outline", "o-doppelt", "Double border", { text: "View invitation", fill: "none", color: "#7c3aed", bw: 4, bc: "#7c3aed", bs: "double", radius: 4 }),
 
     // Mit Icon
-    P("Mit Icon", "i-kaufen", "Kaufen", { text: "Jetzt kaufen", icon: "🛒", bg: "#f97316", radius: 6 }),
-    P("Mit Icon", "i-termin", "Termin", { text: "Termin vereinbaren", icon: "📅", bg: "#2563eb", radius: 6 }),
-    P("Mit Icon", "i-mail", "Nachricht", { text: "Nachricht senden", icon: "✉", bg: "#0f766e", radius: 6 }),
-    P("Mit Icon", "i-download", "Download", { text: "Herunterladen", icon: "⬇", bg: "#16a34a", radius: 6 }),
-    P("Mit Icon", "i-anruf", "Anrufen", { text: "Jetzt anrufen", icon: "☎", bg: "#111827", radius: 6 }),
-    P("Mit Icon", "i-weiter", "Weiter ➜", { text: "Mehr erfahren", icon: "➜", iconPos: "right", bg: "#7c3aed", radius: 50, padX: 32 }),
-    P("Mit Icon", "i-ok", "Bestätigen", { text: "Bestätigen", icon: "✓", bg: "#16a34a", radius: 6 }),
-    P("Mit Icon", "i-stern", "Bewerten", { text: "Jetzt bewerten", icon: "★", bg: "#eab308", color: "#111827", radius: 6 }),
+    P("icon", "i-kaufen", "Buy", { text: "Buy now", icon: "🛒", bg: "#f97316", radius: 6 }),
+    P("icon", "i-termin", "Appointment", { text: "Schedule an appointment", icon: "📅", bg: "#2563eb", radius: 6 }),
+    P("icon", "i-mail", "Message", { text: "Send a message", icon: "✉", bg: "#0f766e", radius: 6 }),
+    P("icon", "i-download", "Download", { text: "Download", icon: "⬇", bg: "#16a34a", radius: 6 }),
+    P("icon", "i-anruf", "Call", { text: "Call now", icon: "☎", bg: "#111827", radius: 6 }),
+    P("icon", "i-weiter", "Next ➜", { text: "Learn more", icon: "➜", iconPos: "right", bg: "#7c3aed", radius: 50, padX: 32 }),
+    P("icon", "i-ok", "Confirm", { text: "Confirm", icon: "✓", bg: "#16a34a", radius: 6 }),
+    P("icon", "i-stern", "Rate", { text: "Rate now", icon: "★", bg: "#eab308", color: "#111827", radius: 6 }),
 
     // Vollbreite
-    P("Vollbreite", "v-blau", "Vollbreite Blau", { text: "Termin bestätigen", full: true, align: "center", bg: "#2563eb", radius: 6, padY: 14 }),
-    P("Vollbreite", "v-verlauf", "Vollbreite Verlauf", { text: "Jetzt anmelden", icon: "➜", iconPos: "right", full: true, align: "center", fill: "gradient", bg: "#7c3aed", bg2: "#db2777", gradDir: "to right", radius: 8, padY: 14 }),
+    P("full", "v-blau", "Full width blue", { text: "Confirm appointment", full: true, align: "center", bg: "#2563eb", radius: 6, padY: 14 }),
+    P("full", "v-verlauf", "Full width gradient", { text: "Sign up now", icon: "➜", iconPos: "right", full: true, align: "center", fill: "gradient", bg: "#7c3aed", bg2: "#db2777", gradDir: "to right", radius: 8, padY: 14 }),
   ];
+
+  // Localize only built-in content; custom templates and last-used text are user data.
+  function localize(getMessage) {
+    DEFAULTS.text = getMessage("defaultText");
+    for (const preset of PRESETS) {
+      const key = "preset_" + preset.id.replace(/-/g, "_");
+      preset.cat = getMessage("category_" + preset.categoryKey);
+      preset.name = getMessage(key + "_name");
+      preset.cfg.text = getMessage(key + "_text");
+    }
+  }
 
   const ICONS = ["✓", "✔", "➜", "➤", "▶", "★", "♥", "✉", "☎", "⬇", "⬆", "🛒", "📅", "🔗", "🎁", "📞", "💬", "🔒", "👉", "✨"];
 
-  return { FONTS, DEFAULTS, PRESETS, ICONS, normalize, buildHtml, buildPlainText, safeUrl, esc };
+  return { FONTS, DEFAULTS, PRESETS, ICONS, localize, normalize, buildHtml, buildPlainText, safeUrl, esc };
 })();
 
 if (typeof module !== "undefined") module.exports = CTA;

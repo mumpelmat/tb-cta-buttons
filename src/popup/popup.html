@@ -1,21 +1,19 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>CTA-Buttons</title>
+  <title data-i18n="extensionName"></title>
   <link rel="stylesheet" href="popup.css">
 </head>
 <body>
   <header>
-    <div id="plainHint" class="hint" hidden>
-      Nur-Text-Nachricht: Es wird nur „Text: Link“ eingefügt. Für echte Buttons das HTML-Format verwenden.
-    </div>
+    <div id="plainHint" class="hint" hidden data-i18n="plainHint"></div>
     <div class="previewBox"><div id="preview"></div></div>
   </header>
 
   <nav class="tabs">
-    <button type="button" data-tab="presets" class="active">Vorlagen</button>
-    <button type="button" data-tab="editor">Anpassen</button>
+    <button type="button" data-tab="presets" class="active" data-i18n="tabPresets"></button>
+    <button type="button" data-tab="editor" data-i18n="tabEditor"></button>
   </nav>
 
   <main>
@@ -24,15 +22,15 @@
     <section id="tab-editor" hidden>
 
       <div class="grp">
-        <h3>Inhalt</h3>
+        <h3 data-i18n="content"></h3>
         <div class="cols">
-          <div class="row wide"><span class="cap">Text</span>
-            <input type="text" data-k="text" maxlength="80" placeholder="z. B. Jetzt entdecken"></div>
-          <div class="row wide"><span class="cap">Link</span>
+          <div class="row wide"><span class="cap" data-i18n="text"></span>
+            <input type="text" data-k="text" maxlength="80" data-i18n-placeholder="textPlaceholder"></div>
+          <div class="row wide"><span class="cap" data-i18n="link"></span>
             <input type="text" id="url" data-k="url" placeholder="https://…  ·  mailto:…  ·  tel:…" spellcheck="false"></div>
-          <div class="row wide"><span class="cap">Icon</span>
+          <div class="row wide"><span class="cap" data-i18n="icon"></span>
             <span class="ctl">
-              <input type="text" data-k="icon" maxlength="6" class="iconInput" placeholder="–" aria-label="Icon">
+              <input type="text" data-k="icon" maxlength="6" class="iconInput" placeholder="–" data-i18n-aria-label="icon">
               <span class="seg" data-seg="iconPos"></span>
             </span></div>
           <div class="row wide"><span class="cap"></span><div id="iconQuick" class="iconQuick"></div></div>
@@ -40,57 +38,57 @@
       </div>
 
       <div class="grp">
-        <h3>Farbe</h3>
+        <h3 data-i18n="color"></h3>
         <div class="cols">
-          <div class="row"><span class="cap">Füllung</span><span class="seg" data-seg="fill"></span></div>
-          <div class="row"><span class="cap">Textfarbe</span><span class="colorField" data-color="color"></span></div>
-          <div class="row" data-show="fill!=none"><span class="cap">Hintergrund</span><span class="colorField" data-color="bg"></span></div>
-          <div class="row" data-show="fill=gradient"><span class="cap">Verlauf bis</span><span class="colorField" data-color="bg2"></span></div>
-          <div class="row" data-show="fill=gradient"><span class="cap">Richtung</span><span class="seg" data-seg="gradDir"></span></div>
+          <div class="row"><span class="cap" data-i18n="fill"></span><span class="seg" data-seg="fill"></span></div>
+          <div class="row"><span class="cap" data-i18n="textColor"></span><span class="colorField" data-color="color"></span></div>
+          <div class="row" data-show="fill!=none"><span class="cap" data-i18n="background"></span><span class="colorField" data-color="bg"></span></div>
+          <div class="row" data-show="fill=gradient"><span class="cap" data-i18n="gradientEnd"></span><span class="colorField" data-color="bg2"></span></div>
+          <div class="row" data-show="fill=gradient"><span class="cap" data-i18n="direction"></span><span class="seg" data-seg="gradDir"></span></div>
         </div>
       </div>
 
       <div class="grp">
-        <h3>Rahmen &amp; Form</h3>
+        <h3 data-i18n="borderShape"></h3>
         <div class="cols">
-          <div class="row"><span class="cap">Breite</span><span class="rng"><input type="range" min="0" max="12" data-k="bw"><output data-o="bw"></output></span></div>
-          <div class="row"><span class="cap">Ecken</span><span class="rng"><input type="range" min="0" max="60" data-k="radius"><output data-o="radius"></output></span></div>
-          <div class="row" data-show="bw>0"><span class="cap">Stil</span><span class="seg" data-seg="bs"></span></div>
-          <div class="row" data-show="bw>0"><span class="cap">Seiten</span><span class="seg" data-sides></span></div>
-          <div class="row" data-show="bw>0"><span class="cap">Farbe</span><span class="ctl"><span class="colorField" data-color="bc"></span><span class="tog" data-tog="bcSame"></span></span></div>
+          <div class="row"><span class="cap" data-i18n="width"></span><span class="rng"><input type="range" min="0" max="12" data-k="bw"><output data-o="bw"></output></span></div>
+          <div class="row"><span class="cap" data-i18n="corners"></span><span class="rng"><input type="range" min="0" max="60" data-k="radius"><output data-o="radius"></output></span></div>
+          <div class="row" data-show="bw>0"><span class="cap" data-i18n="style"></span><span class="seg" data-seg="bs"></span></div>
+          <div class="row" data-show="bw>0"><span class="cap" data-i18n="sides"></span><span class="seg" data-sides></span></div>
+          <div class="row" data-show="bw>0"><span class="cap" data-i18n="color"></span><span class="ctl"><span class="colorField" data-color="bc"></span><span class="tog" data-tog="bcSame"></span></span></div>
         </div>
       </div>
 
       <div class="grp">
-        <h3>Schatten <span class="tog" data-tog="shOn" data-tip="Schatten ein/aus"></span></h3>
+        <h3><span data-i18n="shadow"></span> <span class="tog" data-tog="shOn"></span></h3>
         <div class="cols" data-show="shOn=true">
-          <div class="row"><span class="cap">Horizontal</span><span class="rng"><input type="range" min="-30" max="30" data-k="shX"><output data-o="shX"></output></span></div>
-          <div class="row"><span class="cap">Vertikal</span><span class="rng"><input type="range" min="-30" max="30" data-k="shY"><output data-o="shY"></output></span></div>
-          <div class="row"><span class="cap">Weichheit</span><span class="rng"><input type="range" min="0" max="60" data-k="shBlur"><output data-o="shBlur"></output></span></div>
-          <div class="row"><span class="cap">Ausbreitung</span><span class="rng"><input type="range" min="-10" max="30" data-k="shSpread"><output data-o="shSpread"></output></span></div>
-          <div class="row"><span class="cap">Farbe</span><span class="colorField" data-color="shColor"></span></div>
-          <div class="row"><span class="cap">Deckkraft</span><span class="rng"><input type="range" min="0" max="100" data-k="shAlpha"><output data-o="shAlpha" data-u=" %"></output></span></div>
+          <div class="row"><span class="cap" data-i18n="horizontal"></span><span class="rng"><input type="range" min="-30" max="30" data-k="shX"><output data-o="shX"></output></span></div>
+          <div class="row"><span class="cap" data-i18n="vertical"></span><span class="rng"><input type="range" min="-30" max="30" data-k="shY"><output data-o="shY"></output></span></div>
+          <div class="row"><span class="cap" data-i18n="blur"></span><span class="rng"><input type="range" min="0" max="60" data-k="shBlur"><output data-o="shBlur"></output></span></div>
+          <div class="row"><span class="cap" data-i18n="spread"></span><span class="rng"><input type="range" min="-10" max="30" data-k="shSpread"><output data-o="shSpread"></output></span></div>
+          <div class="row"><span class="cap" data-i18n="color"></span><span class="colorField" data-color="shColor"></span></div>
+          <div class="row"><span class="cap" data-i18n="opacity"></span><span class="rng"><input type="range" min="0" max="100" data-k="shAlpha"><output data-o="shAlpha" data-u=" %"></output></span></div>
         </div>
       </div>
 
       <div class="grp">
-        <h3>Schrift &amp; Größe</h3>
+        <h3 data-i18n="fontSize"></h3>
         <div class="cols">
-          <div class="row"><span class="cap">Schriftart</span><select data-k="font" id="font"></select></div>
-          <div class="row"><span class="cap">Größe</span><span class="rng"><input type="range" min="10" max="36" data-k="size"><output data-o="size"></output></span></div>
-          <div class="row"><span class="cap">Stärke</span><span class="ctl"><span class="seg" data-seg="weight"></span><span class="tog" data-tog="uppercase" data-tip="Großbuchstaben"></span></span></div>
-          <div class="row"><span class="cap">Zeichenabst.</span><span class="rng"><input type="range" min="0" max="5" data-k="spacing"><output data-o="spacing"></output></span></div>
-          <div class="row"><span class="cap">Höhe</span><span class="rng"><input type="range" min="4" max="40" data-k="padY"><output data-o="padY"></output></span></div>
-          <div class="row"><span class="cap">Breite</span><span class="rng"><input type="range" min="8" max="80" data-k="padX"><output data-o="padX"></output></span></div>
-          <div class="row"><span class="cap">Position</span><span class="ctl"><span class="seg" data-seg="align" data-hide-when="full"></span><span class="tog" data-tog="full" data-tip="Volle Breite"></span></span></div>
+          <div class="row"><span class="cap" data-i18n="font"></span><select data-k="font" id="font"></select></div>
+          <div class="row"><span class="cap" data-i18n="size"></span><span class="rng"><input type="range" min="10" max="36" data-k="size"><output data-o="size"></output></span></div>
+          <div class="row"><span class="cap" data-i18n="weight"></span><span class="ctl"><span class="seg" data-seg="weight"></span><span class="tog" data-tog="uppercase"></span></span></div>
+          <div class="row"><span class="cap" data-i18n="spacing"></span><span class="rng"><input type="range" min="0" max="5" data-k="spacing"><output data-o="spacing"></output></span></div>
+          <div class="row"><span class="cap" data-i18n="height"></span><span class="rng"><input type="range" min="4" max="40" data-k="padY"><output data-o="padY"></output></span></div>
+          <div class="row"><span class="cap" data-i18n="width"></span><span class="rng"><input type="range" min="8" max="80" data-k="padX"><output data-o="padX"></output></span></div>
+          <div class="row"><span class="cap" data-i18n="position"></span><span class="ctl"><span class="seg" data-seg="align" data-hide-when="full"></span><span class="tog" data-tog="full"></span></span></div>
         </div>
       </div>
 
       <div class="grp last">
-        <h3>Als Vorlage speichern</h3>
+        <h3 data-i18n="saveAsTemplate"></h3>
         <div class="saveRow">
-          <input type="text" id="tplName" maxlength="40" placeholder="Name der Vorlage">
-          <button type="button" id="saveTpl">Speichern</button>
+          <input type="text" id="tplName" maxlength="40" data-i18n-placeholder="templateNamePlaceholder">
+          <button type="button" id="saveTpl" data-i18n="save"></button>
         </div>
       </div>
     </section>
@@ -98,10 +96,11 @@
 
   <footer>
     <span id="status" role="status"></span>
-    <button type="button" id="reset">Zurücksetzen</button>
-    <button type="button" id="insert" class="primary">In Nachricht einfügen</button>
+    <button type="button" id="reset" data-i18n="reset"></button>
+    <button type="button" id="insert" class="primary" data-i18n="insert"></button>
   </footer>
 
+  <script src="i18n.js"></script>
   <script src="cta-core.js"></script>
   <script src="popup.js"></script>
 </body>

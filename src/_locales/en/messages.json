@@ -1,0 +1,443 @@
+{
+  "extensionName": {
+    "message": "CTA Buttons"
+  },
+  "extensionDescription": {
+    "message": "Insert customizable call-to-action buttons (with or without icons) into emails, with templates, live preview and your own presets."
+  },
+  "insertAction": {
+    "message": "Insert CTA button"
+  },
+  "locale": {
+    "message": "en"
+  },
+  "tabPresets": {
+    "message": "Templates"
+  },
+  "tabEditor": {
+    "message": "Customize"
+  },
+  "content": {
+    "message": "Content"
+  },
+  "text": {
+    "message": "Text"
+  },
+  "link": {
+    "message": "Link"
+  },
+  "icon": {
+    "message": "Icon"
+  },
+  "color": {
+    "message": "Color"
+  },
+  "fill": {
+    "message": "Fill"
+  },
+  "textColor": {
+    "message": "Text color"
+  },
+  "background": {
+    "message": "Background"
+  },
+  "gradientEnd": {
+    "message": "Gradient end"
+  },
+  "direction": {
+    "message": "Direction"
+  },
+  "borderShape": {
+    "message": "Border & shape"
+  },
+  "width": {
+    "message": "Width"
+  },
+  "corners": {
+    "message": "Corners"
+  },
+  "style": {
+    "message": "Style"
+  },
+  "sides": {
+    "message": "Sides"
+  },
+  "shadow": {
+    "message": "Shadow"
+  },
+  "horizontal": {
+    "message": "Horizontal"
+  },
+  "vertical": {
+    "message": "Vertical"
+  },
+  "blur": {
+    "message": "Blur"
+  },
+  "spread": {
+    "message": "Spread"
+  },
+  "opacity": {
+    "message": "Opacity"
+  },
+  "fontSize": {
+    "message": "Font & size"
+  },
+  "font": {
+    "message": "Font"
+  },
+  "size": {
+    "message": "Size"
+  },
+  "weight": {
+    "message": "Weight"
+  },
+  "spacing": {
+    "message": "Spacing"
+  },
+  "height": {
+    "message": "Height"
+  },
+  "position": {
+    "message": "Position"
+  },
+  "saveAsTemplate": {
+    "message": "Save as template"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "reset": {
+    "message": "Reset"
+  },
+  "insert": {
+    "message": "Insert into message"
+  },
+  "plainHint": {
+    "message": "Plain-text message: only “Text: Link” will be inserted. Use HTML format for buttons."
+  },
+  "textPlaceholder": {
+    "message": "e.g. Discover now"
+  },
+  "templateNamePlaceholder": {
+    "message": "Template name"
+  },
+  "iconLeft": {
+    "message": "Icon to the left of text"
+  },
+  "iconRight": {
+    "message": "Icon to the right of text"
+  },
+  "fillSolid": {
+    "message": "Solid color"
+  },
+  "fillGradient": {
+    "message": "Gradient"
+  },
+  "fillNone": {
+    "message": "Transparent (outline)"
+  },
+  "gradientVertical": {
+    "message": "Vertical"
+  },
+  "gradientHorizontal": {
+    "message": "Horizontal"
+  },
+  "gradientDiagonal": {
+    "message": "Diagonal"
+  },
+  "borderSolid": {
+    "message": "Solid"
+  },
+  "borderDashed": {
+    "message": "Dashed"
+  },
+  "borderDotted": {
+    "message": "Dotted"
+  },
+  "borderDouble": {
+    "message": "Double (3 px or wider)"
+  },
+  "weightNormal": {
+    "message": "Normal"
+  },
+  "weightBold": {
+    "message": "Bold"
+  },
+  "alignLeft": {
+    "message": "Align left"
+  },
+  "alignCenter": {
+    "message": "Align center"
+  },
+  "alignRight": {
+    "message": "Align right"
+  },
+  "borderTop": {
+    "message": "Top border"
+  },
+  "borderRight": {
+    "message": "Right border"
+  },
+  "borderBottom": {
+    "message": "Bottom border"
+  },
+  "borderLeft": {
+    "message": "Left border"
+  },
+  "borderSameColor": {
+    "message": "Use text color for border"
+  },
+  "uppercase": {
+    "message": "Uppercase"
+  },
+  "fullWidth": {
+    "message": "Full width"
+  },
+  "toggleShadow": {
+    "message": "Toggle shadow"
+  },
+  "hexColor": {
+    "message": "Hex color value"
+  },
+  "hue": {
+    "message": "Hue"
+  },
+  "saturation": {
+    "message": "Saturation"
+  },
+  "lightness": {
+    "message": "Lightness"
+  },
+  "deleteTemplate": {
+    "message": "Delete template"
+  },
+  "customTemplates": {
+    "message": "My templates"
+  },
+  "noTemplates": {
+    "message": "No templates yet. Save the current button as a template under “Customize”."
+  },
+  "errorText": {
+    "message": "Please enter button text."
+  },
+  "errorUrl": {
+    "message": "Please enter a valid link (http, https, mailto or tel)."
+  },
+  "errorCompose": {
+    "message": "No compose window found."
+  },
+  "noIcon": {
+    "message": "No icon"
+  },
+  "errorTemplateName": {
+    "message": "Please enter a template name."
+  },
+  "templateLabel": {
+    "message": "Template $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Blue"
+      }
+    }
+  },
+  "templateSaved": {
+    "message": "Template “$NAME$” saved.",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Blue"
+      }
+    }
+  },
+  "errorInsert": {
+    "message": "Insertion failed: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection closed"
+      }
+    }
+  },
+  "defaultText": {
+    "message": "Discover now"
+  },
+  "category_solid": {
+    "message": "Solid color"
+  },
+  "category_gradient": {
+    "message": "Gradient"
+  },
+  "category_outline": {
+    "message": "Outline"
+  },
+  "category_icon": {
+    "message": "With icon"
+  },
+  "category_full": {
+    "message": "Full width"
+  },
+  "preset_blau_name": {
+    "message": "Blue"
+  },
+  "preset_blau_text": {
+    "message": "Discover now"
+  },
+  "preset_gruen_name": {
+    "message": "Green"
+  },
+  "preset_gruen_text": {
+    "message": "Try for free"
+  },
+  "preset_orange_name": {
+    "message": "Orange"
+  },
+  "preset_orange_text": {
+    "message": "Get the offer"
+  },
+  "preset_rot_name": {
+    "message": "Red"
+  },
+  "preset_rot_text": {
+    "message": "Act now"
+  },
+  "preset_schwarz_name": {
+    "message": "Black, square"
+  },
+  "preset_schwarz_text": {
+    "message": "Learn more"
+  },
+  "preset_pill_name": {
+    "message": "Purple pill"
+  },
+  "preset_pill_text": {
+    "message": "Let's go"
+  },
+  "preset_grau_name": {
+    "message": "Light gray"
+  },
+  "preset_grau_text": {
+    "message": "View overview"
+  },
+  "preset_3d_name": {
+    "message": "Hard shadow"
+  },
+  "preset_3d_text": {
+    "message": "Get started"
+  },
+  "preset_weich_name": {
+    "message": "Soft shadow"
+  },
+  "preset_weich_text": {
+    "message": "Get started"
+  },
+  "preset_sunset_name": {
+    "message": "Sunset"
+  },
+  "preset_sunset_text": {
+    "message": "Book now"
+  },
+  "preset_ozean_name": {
+    "message": "Ocean"
+  },
+  "preset_ozean_text": {
+    "message": "Learn more"
+  },
+  "preset_berry_name": {
+    "message": "Berry"
+  },
+  "preset_berry_text": {
+    "message": "Get it now"
+  },
+  "preset_minze_name": {
+    "message": "Mint"
+  },
+  "preset_minze_text": {
+    "message": "Try it out"
+  },
+  "preset_o_blau_name": {
+    "message": "Blue outline"
+  },
+  "preset_o_blau_text": {
+    "message": "View details"
+  },
+  "preset_o_dunkel_name": {
+    "message": "Pill outline"
+  },
+  "preset_o_dunkel_text": {
+    "message": "Learn more"
+  },
+  "preset_o_gestrichelt_name": {
+    "message": "Dashed"
+  },
+  "preset_o_gestrichelt_text": {
+    "message": "Sign up now"
+  },
+  "preset_o_doppelt_name": {
+    "message": "Double border"
+  },
+  "preset_o_doppelt_text": {
+    "message": "View invitation"
+  },
+  "preset_i_kaufen_name": {
+    "message": "Buy"
+  },
+  "preset_i_kaufen_text": {
+    "message": "Buy now"
+  },
+  "preset_i_termin_name": {
+    "message": "Appointment"
+  },
+  "preset_i_termin_text": {
+    "message": "Schedule an appointment"
+  },
+  "preset_i_mail_name": {
+    "message": "Message"
+  },
+  "preset_i_mail_text": {
+    "message": "Send a message"
+  },
+  "preset_i_download_name": {
+    "message": "Download"
+  },
+  "preset_i_download_text": {
+    "message": "Download"
+  },
+  "preset_i_anruf_name": {
+    "message": "Call"
+  },
+  "preset_i_anruf_text": {
+    "message": "Call now"
+  },
+  "preset_i_weiter_name": {
+    "message": "Next ➜"
+  },
+  "preset_i_weiter_text": {
+    "message": "Learn more"
+  },
+  "preset_i_ok_name": {
+    "message": "Confirm"
+  },
+  "preset_i_ok_text": {
+    "message": "Confirm"
+  },
+  "preset_i_stern_name": {
+    "message": "Rate"
+  },
+  "preset_i_stern_text": {
+    "message": "Rate now"
+  },
+  "preset_v_blau_name": {
+    "message": "Full width blue"
+  },
+  "preset_v_blau_text": {
+    "message": "Confirm appointment"
+  },
+  "preset_v_verlauf_name": {
+    "message": "Full width gradient"
+  },
+  "preset_v_verlauf_text": {
+    "message": "Sign up now"
+  }
+}
